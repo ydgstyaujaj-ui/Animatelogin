@@ -1,0 +1,44 @@
+{
+  "dialog_enable": true,
+  "online_enable": true,
+
+  "title": "Premium Login",
+  "descriptions": [
+	"Welcome to Premium Access.",
+	"Enter your password to continue.",
+	"Make sure your device is registered."
+  ],
+
+  "button_login": "Login",
+  "button_admin": "Admin",
+  "button_copy": "Copy ID",
+  "admin_url": "https://google.com",
+
+  "device_section": [
+	{
+  	"device_id": "4a3ab3c63cd3c2c1",
+  	"password": "SKYGODS",
+  	"expire_date": "2025-12-31"
+	},
+	{
+  	"device_id": "abcdef9876543210",
+  	"password": "NIGA-VIP-97267",
+  	"expire_date": "2026-01-15"
+	},
+   {
+  	"device_id": "abcdef9876543210",
+  	"password": "NIGA-VIP-97267",
+  	"expire_date": "2026-01-15"
+	},
+   {
+  	"device_id": "abcdef9876543210",
+  	"password": "NIGA-VIP-97267",
+  	"expire_date": "2026-01-15"
+	},
+   {
+  	"device_id": "4001646537,
+  	"password": "NIGA-VIP-97267",
+  	"expire_date": "2026-01-01"
+	}
+  ]
+}
